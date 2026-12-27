@@ -1,0 +1,8 @@
+[flake8]
+# PEP 8: длина строки не более 79 символов
+max-line-length = 79
+exclude =
+    .git,
+    __pycache__,
+    .venv,
+    venv
